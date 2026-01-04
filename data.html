@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Website Ziantrks</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- JS -->
+  <script>
+    function toggleSocial() {
+      const menu = document.getElementById("SocialMenu");
+      menu.classList.toggle("max-h-0")
+      menu.classList.toggle("max-h-[300px]")
+      
+
+    }
+  </script>
+
+  <!-- CSS INTERNAL -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', serif;
+    }
+
+    body {
+      background: hsl(270, 100%, 30%);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    header {
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      font-weight: 700;
+      text-shadow: 5px 5px 5px rgb(17, 0, 255);
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      margin: 0 auto 20px;
+      border-radius: 12px;
+      max-width: 800px;
+    }
+
+
+    .tombol-keren {
+      padding: 10px 30px;
+      font-size: 15px;
+      font-weight: bold;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .tombol-keren:hover {
+      transform: scale(1.05);
+    }
+
+    .btns {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo {
+      width: 22px;
+      height: 22px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="animate__animated animate__fadeInUp">
+    Hi Everyone Welcome! Gue Ziantrks 🚀
+  </h1>
+  <h2 class="animate__animated animate__fadeIn animate__delay-1s">
+    welcome to my first HTML website!
+  </h2>
+
+  <nav class="animate__animated animate__fadeIn animate__delay-2s">
+    <a href="#">Anak</a>
+    <a href="#">Endang</a>
+    <a href="#">&</a>
+    <a href="#">Yuni</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="card animate__animated animate__fadeInUp">
+    <h2 class="text-2xl font-bold">Welcome To My Website! Warga Sipil!</h2>
+    <p>Website ini menyimpan portofolio Saya yang bisa teman-teman akses.</p>
+  </div>
+
+  <div class="card animate__animated animate__fadeInUp animate__delay-1s">
+    <h1 class="text-5xl font-bold text-green-500 bg-gradient-to-r from-blue-500 to-purple-500 text-white w-full text-center rounded-2xl">👨‍💻 MY PORTOFOLIO</h1>
+    <ul class="space-y-4 mt-4">
+
+      <li>
+        <a href="https://bungatelang.my.canva.site/dagng1g1tyk" target="_blank">
+          <button class="tombol-keren text-2xl mb-6 mt-10 w-full align-items-center">PORTOFOLIO DESAIN GRAFIS</button>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://ziaaaantrks.github.io/CodingCamp-27Oct2025-Zyy/" target="_self">
+          <button class="tombol-keren text-2xl mb-6 w-full">PORTOFOLIO CODING</button>
+        </a>
+      </li>
+
+      <li>
+        <a href="porto.html" target="_self">
+          <button class="tombol-keren text-2xl mb-6 w-full">PORTOFOLIO CODING (Python)</button>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.instagram.com/mindsetgrowt?igsh=aHM2MmR2NDhwaGc=" target="_parent">
+          <button class="tombol-keren text-2xl mb-6 w-full">PLATFORM CONTENT</button>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+
+<div class="card animate__animated animate__fadeInUp mt-8">
+  <h2 class="text-2xl font-bold mb-4 text-left">🎵 Fav Song</h2>
+
+  <div class="relative pt-[50.25%]">
+    <iframe
+      src="https://www.youtube.com/embed/B091oc37QeY"
+      class="absolute top-0 left-0 w-full h-full rounded-2xl"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+<button
+  onclick="toggleSocial()"
+  class="tombol-keren w-full mt-10">
+  Social Links
+</button>
+
+<ul
+  id="SocialMenu"
+  class="overflow-hidden max-h-0 transition-all duration-500 space-y-4 mt-4">
+
+  <li>
+    <a href="https://www.instagram.com/ziaanntr.ks?igsh=MXVib3Uya3F6bWVoaw==" target="_blank">
+      <button class="tombol-keren btns text-2xl w-80 flex justify-center block mx-auto">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+          class="logo">
+        Instagram
+      </button>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://github.com/Ziaaaantrks" target="_blank">
+      <button class="tombol-keren btns text-2xl w-80 flex justify-center block mx-auto">
+        <img 
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/1200px-Octicons-mark-github.svg.png?20180806170715"
+          class="logo">
+        GitHub
+      </button>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.linkedin.com/in/fauzi-antariksa-890274290/?trk=opento_sprofile_goalscard" target="_self">
+      <button class="tombol-keren btns text-2xl w-80 flex justify-center block mx-auto">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png?20140125013055"
+          class="logo">
+          Linkedin
+      </button>
+    </a>
+  </li>
+
+</ul>
+
+
+</div>
+</div>
+
+
+
+<footer class="w-full">
+  &copy; Dibuat oleh Fauzi Antariksa. (Zyy) 2025
+</footer>
+
+</body>

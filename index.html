@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEBSITE FROM ZYY</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* ===== VIDEO BACKGROUND ===== */
+    .video-bg {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 120vw;
+      height: 120vh;
+      transform: translate(-50%, -50%);
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    .video-bg iframe {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Overlay gelap */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      z-index: -1;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 50px;
+      background: rgba(255,255,255,0.9);
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: 600;
+      color: #ff002b;
+      
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #ff0000;
+      font-weight: bold;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.6em;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px rgba(0,0,0,0.8);
+    }
+
+    .hero h2 {
+      font-size: 1.4em;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      margin-bottom: 30px;
+      font-size: 1.1em;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      background: #00ff26;
+      color: #000;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: red;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(255,255,255,0.9);
+      color: #000;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🎥 YOUTUBE BACKGROUND -->
+  <div class="video-bg">
+    <iframe
+      src="https://www.youtube.com/embed/XXtKO3B-mcM?autoplay=1&mute=1&loop=1&playlist=XXtKO3B-mcM&controls=0&showinfo=0&modestbranding=1"
+      frameborder="0"
+      allow="autoplay; fullscreen">
+    </iframe>
+  </div>
+
+  <div class="overlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">WEB ZYY</div>
+    <ul class="nav-links">
+      <li><a href="#">FAUZI</a></li>
+      <li><a href="#">ANAK</a></li>
+      <li><a href="#">ENDANGS & YUNSS</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="animate__animated animate__fadeInDown">
+      Hi Everyone Welcome! Gue Ziantrks 🚀
+    </h1>
+    <h2 class="animate__animated animate__fadeInUp animate__delay-1s">
+      Website By Fauzi Halim Antariksa
+    </h2>
+    <p class="animate__animated animate__fadeIn animate__delay-2s">
+      KLIK "Mulai Sekarang" UNTUK MELIHAT WEBSITE PORTOFOLIO
+    </p>
+    <a href="data.html" class="btn animate__animated animate__fadeInUp animate__delay-3s">
+      Mulai Sekarang
+    </a>
+  </section>
+  <br>
+  <br>
+  <br>
+
+  <footer>
+    &copy; 2026 Fauzi Halim Antariksa
+  </footer>
+
+  <br>
+  <br>
+
+</body>
+</html>
